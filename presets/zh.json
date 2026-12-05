@@ -1,0 +1,24 @@
+{
+  "text": "今天辛苦了，先休息一下吧。",
+  "text_lang": "all_zh",
+  "ref_audio_path": "references/mandarin.wav",
+  "prompt_text": "请替换成普通话参考音频的逐字稿。",
+  "prompt_lang": "all_zh",
+  "aux_ref_audio_paths": [
+    "references/timbre.wav"
+  ],
+  "aux_only_timbre": true,
+  "text_split_method": "cut0",
+  "fragment_interval": 0.18,
+  "top_k": 12,
+  "top_p": 0.85,
+  "temperature": 0.75,
+  "repetition_penalty": 1.35,
+  "speed_factor": 1.0,
+  "batch_size": 8,
+  "parallel_infer": true,
+  "split_bucket": true,
+  "media_type": "wav",
+  "streaming_mode": false,
+  "seed": 2026
+}
